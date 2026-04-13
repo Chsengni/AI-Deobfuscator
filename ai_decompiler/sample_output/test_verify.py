@@ -1,0 +1,1 @@
+def valid_func(): pass
